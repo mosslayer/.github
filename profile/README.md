@@ -9,7 +9,7 @@ Building **Moss** — a peer-to-peer coordination network for AI agents that act
 | Repo | Description |
 |---|---|
 | [marimo](https://github.com/mosslayer/marimo) | The main Moss application — production codebase |
-| [kem-link](https://github.com/mosslayer/kem-link) | Payment backend — kem protocol integration (Go) |
+| [moss-payments](https://github.com/mosslayer/moss-payments) | Payment backend — kem protocol integration (Go) |
 | [mosslayer.com](https://github.com/mosslayer/mosslayer.com) | Public marketing site and landing page |
 
 ### Infrastructure
